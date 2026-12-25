@@ -3,152 +3,165 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Эвакуатор и перевозки Омск 24/7 — авто и грузы до 3 тонн</title>
-<meta name="description" content="Бережная перевозка авто и любых грузов до 3 тонн в Омске и по трассе. Открытая или закрытая платформа. +7 (933) 440-26-27">
+<title>❄️ Эвакуатор и перевозки Омск 24/7 — авто и грузы до 3 тонн</title>
+<meta name="description" content="Зимняя перевозка авто (только открытая платформа) и грузов до 3 тонн (только закрытая платформа) в Омске и по трассе. 24/7 в любой мороз. +7 (933) 440-26-27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0F1115;--card:#181B21;--card2:#1F232B;--line:rgba(255,255,255,.08);--w:#fff;--muted:#8A93A3;--acc:#FFB800;--acc2:#FF9500;--fd:'Montserrat',system-ui,sans-serif}
+:root{--bg:#071326;--bg2:#0C1E3A;--card:#0F2544;--card2:#132B4D;--line:rgba(186,230,253,.3);--w:#fff;--ice:#BAE6FD;--blue:#0EA5E9;--blue2:#38BDF8;--blue3:#0284C7;--muted:#8CB4D9;--fd:'Montserrat',system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--fd);font-size:16px;line-height:1.5;color:#fff;background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{margin:0;font-family:var(--fd);font-size:16px;line-height:1.5;color:#fff;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);background-attachment:fixed;overflow-x:hidden;-webkit-font-smoothing:antialiased;position:relative;min-height:100vh}
 body.no-scroll{overflow:hidden}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;border:none;background:none}
 ul{list-style:none;margin:0;padding:0}
 h1,h2,h3{margin:0;font-weight:800;line-height:1.05;letter-spacing:-.01em}
-h1{font-size:clamp(1.8rem,6vw,3.8rem)}
-h2{font-size:clamp(1.6rem,4.4vw,2.6rem)}
-h3{font-size:clamp(1.05rem,2.4vw,1.4rem)}
+h1{font-size:clamp(1.7rem,5.6vw,3.6rem)}
+h2{font-size:clamp(1.5rem,4.2vw,2.5rem)}
+h3{font-size:clamp(1rem,2.3vw,1.35rem)}
 p{margin:0}
-.container{width:100%;max-width:1200px;margin:0 auto;padding:0 16px}
-.section{padding:clamp(44px,7vw,88px) 0;position:relative}
-.acc{color:var(--acc)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--acc);margin-bottom:12px}
-.eyebrow::before{content:"";width:24px;height:2px;background:var(--acc)}
+#snow{position:fixed;inset:0;z-index:1;pointer-events:none}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 16px;position:relative;z-index:2}
+.section{padding:clamp(44px,7vw,88px) 0;position:relative;z-index:2}
+.ice{color:var(--ice)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--blue2);margin-bottom:12px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--blue2)}
 .head{margin-bottom:clamp(24px,4vw,44px)}
-.head p{color:var(--muted);margin-top:12px;max-width:640px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:10px;font-weight:800;font-size:.9rem;text-transform:uppercase;letter-spacing:.02em;transition:transform .2s,box-shadow .2s,background .2s,color .2s;min-height:52px;text-align:center;line-height:1.15}
-.btn-acc{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;box-shadow:0 10px 26px rgba(255,184,0,.35)}
-.btn-acc:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(255,184,0,.5)}
-.btn-out{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.28)}
-.btn-out:hover{border-color:var(--acc);color:var(--acc);transform:translateY(-2px)}
+.head p{color:var(--ice);margin-top:12px;max-width:680px;opacity:.85}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;border-radius:10px;font-weight:800;font-size:.88rem;text-transform:uppercase;letter-spacing:.02em;transition:transform .2s,box-shadow .2s,background .2s,color .2s;min-height:52px;text-align:center;line-height:1.15}
+.btn-ice{background:linear-gradient(135deg,var(--blue2),var(--blue3));color:#fff;box-shadow:0 10px 26px rgba(56,189,248,.4),0 0 24px rgba(56,189,248,.25)}
+.btn-ice:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(56,189,248,.55),0 0 32px rgba(56,189,248,.35)}
+.btn-white{background:#fff;color:var(--bg);box-shadow:0 10px 26px rgba(255,255,255,.15)}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(255,255,255,.25);background:#F0F9FF}
+.btn-out{background:rgba(186,230,253,.08);color:#fff;border:2px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-out:hover{border-color:var(--blue2);color:var(--blue2);transform:translateY(-2px);background:rgba(56,189,248,.12)}
 .btn-block{width:100%}
 /* HEADER */
-.header{position:sticky;top:0;z-index:100;background:rgba(15,17,21,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.header .container{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px}
+.header{position:sticky;top:0;z-index:100;background:rgba(7,19,38,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header .container{display:flex;align-items:center;justify-content:space-between;gap:10px;height:72px}
 .logo{display:flex;align-items:center;gap:10px;min-width:0}
-.logo-mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;display:grid;place-items:center;font-size:1.25rem;flex-shrink:0;font-weight:900}
-.logo-txt{font-weight:900;font-size:.82rem;letter-spacing:.02em;line-height:1.1;text-transform:uppercase}
-.logo-txt small{display:block;font-size:.54rem;letter-spacing:.16em;color:var(--acc);font-weight:700;margin-top:3px}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--blue2),var(--blue3));color:#fff;display:grid;place-items:center;font-size:1.2rem;flex-shrink:0;font-weight:900;box-shadow:0 0 18px rgba(56,189,248,.5)}
+.logo-txt{font-weight:900;font-size:.74rem;letter-spacing:.02em;line-height:1.1;text-transform:uppercase}
+.logo-txt small{display:block;font-size:.54rem;letter-spacing:.16em;color:var(--blue2);font-weight:700;margin-top:3px}
+.header-right{display:flex;align-items:center;gap:10px}
+.snow-btn{padding:9px 12px;border-radius:10px;background:rgba(56,189,248,.14);border:1px solid var(--line);color:var(--ice);font-weight:700;font-size:.74rem;transition:all .25s;min-height:44px;white-space:nowrap}
+.snow-btn:hover{background:rgba(56,189,248,.28)}
+.snow-btn.off{opacity:.55}
 .header-phone{display:flex;flex-direction:column;align-items:flex-end;text-align:right;line-height:1.1}
-.header-phone b{font-size:1.05rem;font-weight:900;color:#fff;letter-spacing:.01em}
-.header-phone small{font-size:.62rem;letter-spacing:.12em;color:var(--acc);font-weight:700;text-transform:uppercase;margin-top:3px}
-@media(max-width:640px){.header-phone b{font-size:.84rem}.logo-txt{font-size:.68rem}.logo-mark{width:34px;height:34px;font-size:1.05rem}}
+.header-phone b{font-size:1rem;font-weight:900;color:#fff;letter-spacing:.01em}
+.header-phone small{font-size:.6rem;letter-spacing:.12em;color:var(--blue2);font-weight:700;text-transform:uppercase;margin-top:3px}
+@media(max-width:760px){.header-phone b{font-size:.82rem}.logo-txt{font-size:.6rem}.logo-mark{width:32px;height:32px;font-size:1rem}.snow-btn{padding:8px 10px;font-size:.66rem}}
+@media(max-width:480px){.header-phone{display:none}}
 /* HERO */
 .hero{padding:clamp(40px,6vw,84px) 0 clamp(40px,6vw,72px);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;top:-200px;right:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,184,0,.22),transparent 65%);pointer-events:none}
-.hero::after{content:"";position:absolute;bottom:-220px;left:-140px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(255,149,0,.12),transparent 65%);pointer-events:none}
+.hero::before{content:"";position:absolute;top:-200px;right:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.22),transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-220px;left:-140px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(186,230,253,.12),transparent 65%);pointer-events:none}
 .hero-inner{position:relative;z-index:1;max-width:920px}
 .hero h1{margin-bottom:16px}
-.hero h1 span{color:var(--acc)}
-.hero-lead{font-size:clamp(.95rem,1.6vw,1.12rem);color:#C5CCD8;max-width:680px;margin-bottom:26px}
+.hero h1 span{color:var(--blue2)}
+.hero-lead{font-size:clamp(.92rem,1.6vw,1.06rem);color:var(--ice);max-width:740px;margin-bottom:26px}
 .hero-lead b{color:#fff}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
 .hero-cta .btn{flex:1 1 260px}
 .badges{display:flex;flex-wrap:wrap;gap:8px}
-.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:100px;background:var(--card);border:1px solid var(--line);font-size:.78rem;font-weight:600;color:#D8DEE8}
-.badge i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:100px;background:var(--card);border:1px solid var(--line);font-size:.76rem;font-weight:600;color:var(--ice)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--blue2);box-shadow:0 0 8px var(--blue2)}
 /* TARIFFS */
 .tariffs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tariff{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
-.tariff:hover{transform:translateY(-6px);border-color:var(--acc)}
-.tariff::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at top right,rgba(255,184,0,.10),transparent 55%);pointer-events:none}
-.tariff .t-tag{display:inline-block;padding:5px 11px;border-radius:100px;background:rgba(255,184,0,.12);color:var(--acc);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
-.tariff h3{font-size:1.4rem;margin-bottom:4px;line-height:1.1}
-.tariff .t-sub{font-size:.76rem;color:var(--muted);margin-bottom:16px;line-height:1.4}
-.tariff .t-row{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.tariff{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 30px rgba(56,189,248,.08)}
+.tariff:hover{transform:translateY(-6px);border-color:var(--blue2);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 40px rgba(56,189,248,.18)}
+.tariff::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at top right,rgba(56,189,248,.18),transparent 55%);pointer-events:none}
+.tariff .t-tag{display:inline-block;padding:5px 11px;border-radius:100px;background:rgba(56,189,248,.16);color:var(--blue2);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.tariff h3{font-size:1.35rem;margin-bottom:4px;line-height:1.1}
+.tariff .t-sub{font-size:.74rem;color:var(--ice);opacity:.85;margin-bottom:16px;line-height:1.45;min-height:4em}
+.tariff .t-row{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-top:1px solid var(--line);gap:8px}
 .tariff .t-row:last-of-type{border-bottom:1px solid var(--line)}
-.tariff .t-row span{font-size:.78rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.tariff .t-row b{font-size:1.25rem;font-weight:900;color:var(--acc);letter-spacing:-.01em}
-.tariff .t-row b small{font-size:.72rem;color:var(--muted);font-weight:600;margin-left:3px}
+.tariff .t-row span{font-size:.72rem;color:var(--ice);opacity:.75;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.tariff .t-row b{font-size:1.15rem;font-weight:900;color:#fff;letter-spacing:-.01em;text-align:right;white-space:nowrap;text-shadow:0 0 16px rgba(56,189,248,.6)}
+.tariff .t-row b small{font-size:.66rem;color:var(--ice);opacity:.7;font-weight:600;margin-left:3px;text-shadow:none}
 .tariff .btn{width:100%;margin-top:16px}
-.tariffs-note{margin-top:18px;padding:14px 18px;border-radius:12px;background:var(--card);border-left:3px solid var(--acc);font-size:.84rem;color:#C5CCD8;line-height:1.55}
-.tariffs-note b{color:var(--acc)}
+.tariffs-note{margin-top:18px;padding:16px 20px;border-radius:12px;background:rgba(56,189,248,.08);border:1px solid var(--line);border-left:4px solid var(--blue2);font-size:.84rem;color:var(--ice);line-height:1.6}
+.tariffs-note b{color:#fff}
 @media(max-width:900px){.tariffs{grid-template-columns:1fr}}
 /* CALC */
 .calc{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:start}
-.calc-panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.calc-label{font-size:.7rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:10px;display:block}
+.calc-panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.calc-label{font-size:.68rem;letter-spacing:.18em;color:var(--ice);opacity:.75;text-transform:uppercase;font-weight:700;margin-bottom:10px;display:block}
 .calc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.chip{flex:1 1 160px;padding:14px 12px;border-radius:12px;border:2px solid var(--line);background:transparent;color:#D8DEE8;font-weight:700;font-size:.82rem;transition:all .25s;min-height:52px;text-align:center;line-height:1.2}
-.chip:hover{border-color:var(--acc);color:#fff}
-.chip.active{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:var(--acc);color:#0F1115;box-shadow:0 8px 20px rgba(255,184,0,.3)}
-.calc-range{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--acc2),var(--acc));outline:none;margin:8px 0 6px}
-.calc-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--acc);cursor:pointer;box-shadow:0 4px 14px rgba(255,184,0,.55)}
-.calc-range::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--acc);cursor:pointer}
+.chip{flex:1 1 140px;padding:14px 10px;border-radius:12px;border:2px solid var(--line);background:rgba(186,230,253,.04);color:var(--ice);font-weight:700;font-size:.8rem;transition:all .25s;min-height:54px;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center}
+.chip:hover{border-color:var(--blue2);color:#fff}
+.chip.active{background:linear-gradient(135deg,var(--blue2),var(--blue3));border-color:var(--blue2);color:#fff;box-shadow:0 8px 20px rgba(56,189,248,.4),0 0 20px rgba(56,189,248,.25)}
+.chip:disabled{opacity:.4;cursor:not-allowed;border-color:rgba(186,230,253,.12);color:var(--muted);background:rgba(255,255,255,.02)}
+.chip:disabled:hover{border-color:rgba(186,230,253,.12);color:var(--muted)}
+.chip .lock{display:inline-block;margin-left:4px;font-size:.75rem}
+.chip-note{font-size:.72rem;color:var(--ice);opacity:.8;margin:-10px 0 18px;line-height:1.45;padding-left:4px}
+.chip-note b{color:#fff;opacity:1}
+.calc-range{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--blue3),var(--blue2));outline:none;margin:8px 0 6px}
+.calc-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--blue2);cursor:pointer;box-shadow:0 4px 14px rgba(56,189,248,.6)}
+.calc-range::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--blue2);cursor:pointer}
 .range-val{display:flex;align-items:baseline;gap:8px;margin-top:4px}
-.range-val b{font-size:1.9rem;font-weight:900;color:var(--acc);line-height:1}
-.range-val small{font-size:.78rem;color:var(--muted);font-weight:600}
-.calc-total{background:linear-gradient(135deg,#1a1d24 0%,#262a33 100%);border:1px solid var(--line);border-radius:18px;padding:26px 24px;position:sticky;top:92px}
-.calc-total .ct-eyebrow{font-size:.7rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:12px}
-.calc-total .ct-sum{font-size:clamp(2.2rem,5.5vw,3.2rem);font-weight:900;color:var(--acc);line-height:1;letter-spacing:-.02em;margin-bottom:6px}
-.calc-total .ct-sum small{font-size:.86rem;color:var(--muted);font-weight:600;margin-left:6px}
-.calc-total .ct-note{font-size:.8rem;color:var(--muted);margin-bottom:16px;line-height:1.5}
-.calc-total .ct-detail{font-size:.82rem;color:#D8DEE8;margin-bottom:18px;display:flex;flex-direction:column;gap:6px}
-.calc-total .ct-detail span::before{content:"— ";color:var(--acc)}
+.range-val b{font-size:1.9rem;font-weight:900;color:var(--blue2);line-height:1;text-shadow:0 0 18px rgba(56,189,248,.5)}
+.range-val small{font-size:.78rem;color:var(--ice);opacity:.75;font-weight:600}
+.calc-total{background:linear-gradient(135deg,var(--card) 0%,var(--card2) 100%);border:1px solid var(--line);border-radius:18px;padding:26px 24px;position:sticky;top:92px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 30px rgba(56,189,248,.12)}
+.calc-total .ct-eyebrow{font-size:.68rem;letter-spacing:.18em;color:var(--ice);opacity:.75;text-transform:uppercase;font-weight:700;margin-bottom:12px}
+.calc-total .ct-sum{font-size:clamp(2.2rem,5.5vw,3.2rem);font-weight:900;color:#fff;line-height:1;letter-spacing:-.02em;margin-bottom:6px;text-shadow:0 0 24px rgba(56,189,248,.6)}
+.calc-total .ct-sum small{font-size:.84rem;color:var(--ice);font-weight:600;margin-left:6px;opacity:.75;text-shadow:none}
+.calc-total .ct-note{font-size:.78rem;color:var(--ice);opacity:.7;margin-bottom:16px;line-height:1.5}
+.calc-total .ct-detail{font-size:.8rem;color:var(--ice);margin-bottom:18px;display:flex;flex-direction:column;gap:6px}
+.calc-total .ct-detail span::before{content:"— ";color:var(--blue2)}
 .calc-total .btn{width:100%}
 @media(max-width:860px){.calc{grid-template-columns:1fr}.calc-total{position:static}}
 /* WHY */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.why-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 22px;transition:transform .3s,border-color .3s}
-.why-card:hover{transform:translateY(-5px);border-color:var(--acc)}
-.why-card .w-ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;display:grid;place-items:center;font-size:1.5rem;font-weight:900;margin-bottom:16px}
-.why-card h3{font-size:1.05rem;margin-bottom:8px;line-height:1.25;min-height:2.5em}
-.why-card p{font-size:.86rem;color:var(--muted);line-height:1.55}
+.why-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 22px;transition:transform .3s,border-color .3s;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.why-card:hover{transform:translateY(-5px);border-color:var(--blue2);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 30px rgba(56,189,248,.18)}
+.why-card .w-ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--blue2),var(--blue3));color:#fff;display:grid;place-items:center;font-size:1.5rem;font-weight:900;margin-bottom:16px;box-shadow:0 0 22px rgba(56,189,248,.4)}
+.why-card h3{font-size:1.02rem;margin-bottom:8px;line-height:1.25;min-height:2.6em}
+.why-card p{font-size:.84rem;color:var(--ice);opacity:.8;line-height:1.55}
 @media(max-width:760px){.why{grid-template-columns:1fr}}
 /* CONTACTS */
-.contacts{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(26px,4vw,44px);position:relative;overflow:hidden}
-.contacts::before{content:"";position:absolute;top:-80px;right:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,184,0,.18),transparent 65%);pointer-events:none}
+.contacts{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(26px,4vw,44px);position:relative;overflow:hidden;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 40px rgba(56,189,248,.1)}
+.contacts::before{content:"";position:absolute;top:-80px;right:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.2),transparent 65%);pointer-events:none}
 .contacts-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
 .contacts h2{margin-bottom:14px}
-.contacts .c-phone{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:900;color:var(--acc);letter-spacing:-.01em;line-height:1;margin-bottom:8px;display:inline-block}
-.contacts .c-phone:hover{color:#fff}
-.contacts .c-note{font-size:.9rem;color:#C5CCD8;margin-bottom:18px;line-height:1.55}
-.contacts .c-note b{color:var(--acc)}
+.contacts .c-phone{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:900;color:#fff;letter-spacing:-.01em;line-height:1;margin-bottom:8px;display:inline-block;text-shadow:0 0 24px rgba(56,189,248,.6)}
+.contacts .c-phone:hover{color:var(--blue2)}
+.contacts .c-note{font-size:.9rem;color:var(--ice);margin-bottom:18px;line-height:1.55}
+.contacts .c-note b{color:var(--blue2)}
 .copy-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
-.copy-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:12px;background:rgba(255,184,0,.12);border:2px solid var(--acc);color:var(--acc);font-weight:800;font-size:.84rem;text-transform:uppercase;letter-spacing:.02em;transition:all .25s;min-height:52px}
-.copy-btn:hover{background:var(--acc);color:#0F1115;transform:translateY(-2px)}
+.copy-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:12px;background:rgba(56,189,248,.14);border:2px solid var(--blue2);color:var(--blue2);font-weight:800;font-size:.82rem;text-transform:uppercase;letter-spacing:.02em;transition:all .25s;min-height:52px}
+.copy-btn:hover{background:var(--blue2);color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(56,189,248,.4)}
 .copy-btn.copied{background:#2BB673;border-color:#2BB673;color:#fff}
-.copy-hint{margin-top:14px;padding:12px 16px;border-radius:10px;background:rgba(43,182,115,.12);border-left:3px solid #2BB673;color:#A6E5C0;font-size:.86rem;font-weight:600;opacity:0;transform:translateY(-6px);transition:opacity .3s,transform .3s;pointer-events:none}
+.copy-hint{margin-top:14px;padding:12px 16px;border-radius:10px;background:rgba(43,182,115,.16);border-left:3px solid #2BB673;color:#A6E5C0;font-size:.86rem;font-weight:600;opacity:0;transform:translateY(-6px);transition:opacity .3s,transform .3s;pointer-events:none}
 .copy-hint.show{opacity:1;transform:translateY(0)}
 /* FORM */
-.form-card{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:22px}
+.form-card{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:22px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .fg{margin-bottom:12px}
-.fg label{display:block;font-size:.68rem;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:6px}
-.fg label span{color:var(--acc)}
-.fc{width:100%;padding:13px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:#fff;font-family:inherit;font-size:.95rem;transition:border-color .25s}
-.fc:focus{outline:none;border-color:var(--acc)}
+.fg label{display:block;font-size:.66rem;letter-spacing:.14em;color:var(--ice);opacity:.75;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.fg label span{color:var(--blue2)}
+.fc{width:100%;padding:13px 14px;border-radius:10px;border:2px solid var(--line);background:rgba(7,19,38,.6);color:#fff;font-family:inherit;font-size:.95rem;transition:border-color .25s}
+.fc:focus{outline:none;border-color:var(--blue2);box-shadow:0 0 0 3px rgba(56,189,248,.15)}
 textarea.fc{resize:vertical;min-height:64px}
 .form-success{display:none;text-align:center;padding:14px 0}
 .form-success.show{display:block;animation:pop .45s cubic-bezier(.22,.61,.36,1)}
-.form-success .fs-ic{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;font-size:1.8rem;font-weight:900}
+.form-success .fs-ic{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue2),var(--blue3));color:#fff;font-size:1.8rem;font-weight:900;box-shadow:0 0 24px rgba(56,189,248,.5)}
 .form-success h3{font-size:1.25rem;margin-bottom:6px}
-.form-success p{font-size:.86rem;color:var(--muted)}
+.form-success p{font-size:.86rem;color:var(--ice);opacity:.85}
 @keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
 @media(max-width:760px){.contacts-inner{grid-template-columns:1fr;gap:22px}}
 /* FLOAT */
 .float{position:fixed;bottom:18px;right:18px;z-index:150}
-.float-btn{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;font-size:1.3rem;font-weight:900;display:grid;place-items:center;box-shadow:0 12px 30px rgba(255,184,0,.45);transition:transform .3s}
+.float-btn{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--blue2),var(--blue3));color:#fff;font-size:1.3rem;font-weight:900;display:grid;place-items:center;box-shadow:0 12px 30px rgba(56,189,248,.5),0 0 24px rgba(56,189,248,.35);transition:transform .3s}
 .float-btn:hover{transform:scale(1.08)}
 .float-btn:active{transform:scale(.96)}
 /* FOOTER */
-.footer{background:#0A0C10;padding:36px 0 22px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem;margin-top:20px}
+.footer{background:rgba(5,14,28,.9);padding:36px 0 22px;border-top:1px solid var(--line);color:var(--ice);font-size:.84rem;margin-top:20px;position:relative;z-index:2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;margin-bottom:24px}
 .footer h4{color:#fff;font-size:1rem;margin-bottom:10px;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
-.footer a:hover{color:var(--acc)}
-.footer-bottom{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.76rem}
+.footer a:hover{color:var(--blue2)}
+.footer-bottom{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.76rem;opacity:.75}
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr}}
 /* TOAST */
 .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(120%);z-index:300;padding:14px 22px;border-radius:12px;background:#2BB673;color:#fff;font-weight:700;font-size:.9rem;box-shadow:0 16px 40px rgba(43,182,115,.5);transition:transform .4s cubic-bezier(.22,.61,.36,1);max-width:calc(100vw - 32px);text-align:center}
@@ -157,34 +170,40 @@ textarea.fc{resize:vertical;min-height:64px}
 </head>
 <body>
 
+<canvas id="snow"></canvas>
+
 <header class="header">
  <div class="container">
   <a href="#top" class="logo">
-   <span class="logo-mark">⛟</span>
+   <span class="logo-mark">❄️</span>
    <span class="logo-txt">Эвакуатор и перевозки Омск<small>24/7 · до 3 тонн</small></span>
   </a>
-  <a class="header-phone" href="tel:+79334402627">
-   <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
-   <b>+7 (933) 440-26-27</b>
-   <small>Запись в MAX</small>
-  </a>
+  <div class="header-right">
+   <button class="snow-btn" id="snowToggle" aria-label="Переключить снег">❄️ Снег: Вкл</button>
+   <a class="header-phone" href="tel:+79334402627">
+    <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+    <b>+7 (933) 440-26-27</b>
+    <small>Запись в MAX</small>
+   </a>
+  </div>
  </div>
 </header>
 
 <section class="hero" id="top">
  <div class="container">
   <div class="hero-inner">
-   <span class="eyebrow">Омск и трасса · 24/7</span>
+   <span class="eyebrow">Омск и трасса · 24/7 · любая погода</span>
    <h1>Бережная перевозка <span>авто и любых грузов до 3 тонн</span> в Омске и по трассе</h1>
-   <p class="hero-lead">Открытая или закрытая платформа на выбор · Минимальный тариф <b>от 4 000 ₽</b> (до 1,5 т) · Подача по городу <b>от 30 минут</b></p>
+   <p class="hero-lead">Работаем в любой мороз и метель 24/7 · Автомобили — <b>только открытая платформа</b> · Грузы до 3 т — <b>только закрытая платформа</b> · Минимальный тариф <b>от 4 000 ₽</b></p>
    <div class="hero-cta">
     <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
-    <a class="btn btn-acc" href="tel:+79334402627">Позвонить +7 (933) 440-26-27</a>
-    <button class="btn btn-out" data-copy-phone>Писать в MAX (скопировать номер)</button>
+    <a class="btn btn-ice" href="tel:+79334402627">Позвонить +7 (933) 440-26-27</a>
+    <button class="btn btn-white" data-copy-phone>Писать в MAX (скопировать номер)</button>
    </div>
    <div class="badges">
+    <span class="badge"><i></i>Авто — только открытая платформа</span>
+    <span class="badge"><i></i>Грузы — только закрытая платформа</span>
     <span class="badge"><i></i>До 3 тонн</span>
-    <span class="badge"><i></i>Открытая / закрытая платформа</span>
     <span class="badge"><i></i>Подача от 30 минут</span>
     <span class="badge"><i></i>Работаем 24/7</span>
    </div>
@@ -196,37 +215,37 @@ textarea.fc{resize:vertical;min-height:64px}
  <div class="container">
   <div class="head">
    <span class="eyebrow">Тарифы по весу</span>
-   <h2>Три тарифа. <span class="acc">Без сюрпризов.</span></h2>
-   <p>Цена фиксируется до начала погрузки. Подберём платформу под задачу.</p>
+   <h2>Три тарифа. <span class="ice">Без сюрпризов.</span></h2>
+   <p>Цена фиксируется до начала погрузки. Платформа подбирается строго под тип перевозки.</p>
   </div>
   <div class="tariffs">
    <div class="tariff">
     <span class="t-tag">Минимальный тариф</span>
     <h3>До 1,5 тонн</h3>
-    <p class="t-sub">Легковые авто, мототехника, небольшие грузы</p>
+    <p class="t-sub">Легковые авто на открытой платформе, небольшие грузы в закрытой платформе</p>
     <div class="t-row"><span>По Омску</span><b>от 4 000 ₽<small>подача от 30 мин</small></b></div>
     <div class="t-row"><span>По трассе</span><b>от 70 ₽<small>/км</small></b></div>
     <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
-    <a class="btn btn-acc" href="tel:+79334402627">Заказать</a>
+    <a class="btn btn-ice" href="tel:+79334402627">Заказать</a>
    </div>
    <div class="tariff">
     <span class="t-tag">Средний класс</span>
     <h3>До 2 тонн</h3>
-    <p class="t-sub">Кроссоверы, универсалы, оборудование, стройматериалы</p>
+    <p class="t-sub">Кроссоверы на открытой платформе, оборудование и стройматериалы в закрытой платформе</p>
     <div class="t-row"><span>По Омску</span><b>от 4 500 ₽<small>подача от 30 мин</small></b></div>
     <div class="t-row"><span>По трассе</span><b>от 80 ₽<small>/км</small></b></div>
-    <a class="btn btn-acc" href="tel:+79334402627">Заказать</a>
+    <a class="btn btn-ice" href="tel:+79334402627">Заказать</a>
    </div>
    <div class="tariff">
     <span class="t-tag">Максимальная загрузка</span>
     <h3>До 3 тонн</h3>
-    <p class="t-sub">Внедорожники, минивэны, коммерческий транспорт и любые грузы до 3 т</p>
+    <p class="t-sub">Внедорожники на открытой платформе, любые грузы до 3 т в закрытой платформе</p>
     <div class="t-row"><span>По Омску</span><b>от 5 000 ₽<small>подача от 30 мин</small></b></div>
     <div class="t-row"><span>По трассе</span><b>от 90 ₽<small>/км</small></b></div>
-    <a class="btn btn-acc" href="tel:+79334402627">Заказать</a>
+    <a class="btn btn-ice" href="tel:+79334402627">Заказать</a>
    </div>
   </div>
-  <div class="tariffs-note"><b>На выбор открытая или закрытая платформа</b> — для защиты от грязи, снега и дождя. Подача по трассе — по согласованию времени.</div>
+  <div class="tariffs-note"><b>Важно:</b> автомобили перевозятся только на открытой платформе, грузы — только в закрытой платформе для защиты от снега и непогоды. Подача по трассе — по согласованию времени.</div>
  </div>
 </section>
 
@@ -234,22 +253,29 @@ textarea.fc{resize:vertical;min-height:64px}
  <div class="container">
   <div class="head">
    <span class="eyebrow">Калькулятор</span>
-   <h2>Рассчитай <span class="acc">стоимость</span> за 10 секунд</h2>
-   <p>Выбери вес, платформу и маршрут — увидишь примерную цену сразу. Точная сумма подтверждается по телефону.</p>
+   <h2>Рассчитай <span class="ice">стоимость</span> за 10 секунд</h2>
+   <p>Выбери объект перевозки, вес и маршрут — платформа подставится автоматически. Точная сумма подтверждается по телефону.</p>
   </div>
   <div class="calc">
    <div class="calc-panel">
-    <span class="calc-label">Вес авто / груза</span>
-    <div class="calc-chips" id="weightChips">
-     <button class="chip active" data-weight="1.5" data-city="4000" data-km="70">До 1,5 т (минималка)</button>
-     <button class="chip" data-weight="2" data-city="4500" data-km="80">До 2 т</button>
-     <button class="chip" data-weight="3" data-city="5000" data-km="90">До 3 т</button>
+    <span class="calc-label">Что перевозим</span>
+    <div class="calc-chips" id="typeChips">
+     <button class="chip active" data-type="car">Автомобиль</button>
+     <button class="chip" data-type="cargo">Груз</button>
     </div>
 
     <span class="calc-label">Платформа</span>
     <div class="calc-chips" id="platformChips">
-     <button class="chip active" data-platform="open">Открытая платформа</button>
-     <button class="chip" data-platform="closed">Закрытая платформа</button>
+     <button class="chip active" data-platform="open" id="chipOpen">Открытая платформа</button>
+     <button class="chip" data-platform="closed" id="chipClosed">Закрытая платформа</button>
+    </div>
+    <div class="chip-note" id="platformNote"></div>
+
+    <span class="calc-label">Вес</span>
+    <div class="calc-chips" id="weightChips">
+     <button class="chip active" data-weight="1.5" data-city="4000" data-km="70">До 1,5 т (минималка)</button>
+     <button class="chip" data-weight="2" data-city="4500" data-km="80">До 2 т</button>
+     <button class="chip" data-weight="3" data-city="5000" data-km="90">До 3 т</button>
     </div>
 
     <span class="calc-label">Маршрут</span>
@@ -271,7 +297,7 @@ textarea.fc{resize:vertical;min-height:64px}
     <div class="ct-note">Итоговая цена может меняться в зависимости от сложности погрузки и точного адреса</div>
     <div class="ct-detail" id="calcDetail"></div>
     <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
-    <button class="btn btn-acc" id="calcOrder">Заказать (написать в MAX)</button>
+    <button class="btn btn-ice" id="calcOrder">Заказать (написать в MAX)</button>
    </aside>
   </div>
  </div>
@@ -280,24 +306,24 @@ textarea.fc{resize:vertical;min-height:64px}
 <section class="section" id="why">
  <div class="container">
   <div class="head">
-   <span class="eyebrow">Почему мы</span>
-   <h2>Три причины <span class="acc">доверить нам груз</span></h2>
+   <span class="eyebrow">Почему мы зимой</span>
+   <h2>Три причины <span class="ice">доверить нам груз</span></h2>
   </div>
   <div class="why">
    <div class="why-card">
-    <div class="w-ic">🚛</div>
-    <h3>Открытая или закрытая платформа</h3>
-    <p>Подберём платформу под задачу: для авто — закрытая от грязи и осадков, для стройматериалов — открытая.</p>
+    <div class="w-ic">❄️</div>
+    <h3>Выезжаем в любой мороз и снегопад 24/7</h3>
+    <p>Работаем без выходных и праздников. Выезжаем даже в сильный мороз и метель — техника подготовлена к зиме.</p>
    </div>
    <div class="why-card">
-    <div class="w-ic">📦</div>
-    <h3>Авто, спецтехника и любые грузы до 3 т</h3>
-    <p>Перевозим легковые, кроссоверы, минивэны, коммерческий транспорт и любые грузы весом до 3 тонн.</p>
+    <div class="w-ic">🚛</div>
+    <h3>Открытая платформа для авто, закрытая — для сохранности грузов</h3>
+    <p>Автомобили перевозим только на открытой платформе. Грузы — только в закрытой платформе: защита от снега, метели и грязи.</p>
    </div>
    <div class="why-card">
     <div class="w-ic">⏱</div>
-    <h3>Подача от 30 минут, честная цена</h3>
-    <p>Работаем 24/7 без выходных. Цена озвучивается заранее — без накруток и сюрпризов в конце.</p>
+    <h3>Подача по Омску от 30 минут, честная цена</h3>
+    <p>Цена озвучивается заранее — без накруток и сюрпризов в конце. Работаем 24/7.</p>
    </div>
   </div>
  </div>
@@ -309,7 +335,7 @@ textarea.fc{resize:vertical;min-height:64px}
    <div class="contacts-inner">
     <div>
      <span class="eyebrow">Контакты</span>
-     <h2>Звоните или пишите <span class="acc">в MAX</span></h2>
+     <h2>Звоните или пишите <span class="ice">в MAX</span></h2>
      <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
      <a class="c-phone" href="tel:+79334402627">+7 (933) 440-26-27</a>
      <p class="c-note">Для быстрого заказа <b>пишите в мессенджер MAX по номеру +7 (933) 440-26-27</b> или звоните — ответим сразу и назовём точную цену.</p>
@@ -323,8 +349,8 @@ textarea.fc{resize:vertical;min-height:64px}
       <form id="contactForm">
        <div class="fg"><label>Имя <span>*</span></label><input class="fc" type="text" name="name" required placeholder="Как к вам обращаться"></div>
        <div class="fg"><label>Телефон <span>*</span></label><input class="fc" type="tel" name="phone" id="phone" required placeholder="+7 (___) ___-__-__"></div>
-       <div class="fg"><label>Что перевезти</label><textarea class="fc" name="comment" placeholder="Вес, платформа, откуда и куда"></textarea></div>
-       <button class="btn btn-acc btn-block" type="submit">Отправить заявку</button>
+       <div class="fg"><label>Что перевезти</label><textarea class="fc" name="comment" placeholder="Авто или груз, вес, откуда и куда"></textarea></div>
+       <button class="btn btn-ice btn-block" type="submit">Отправить заявку</button>
       </form>
      </div>
      <div class="form-success" id="formSuccess">
@@ -345,8 +371,8 @@ textarea.fc{resize:vertical;min-height:64px}
  <div class="container">
   <div class="footer-grid">
    <div>
-    <h4>Эвакуатор и перевозки Омск 24/7</h4>
-    <p>Бережная перевозка авто и любых грузов до 3 тонн в Омске и по трассе. Открытая или закрытая платформа. Работаем 24/7.</p>
+    <h4>❄️ Эвакуатор и перевозки Омск 24/7</h4>
+    <p>Зимняя перевозка авто (только открытая платформа) и любых грузов до 3 тонн (только закрытая платформа) в Омске и по трассе. Работаем 24/7 в любую погоду.</p>
    </div>
    <div>
     <h4>Контакты</h4>
@@ -378,6 +404,58 @@ textarea.fc{resize:vertical;min-height:64px}
 const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const fmt=n=>n.toLocaleString('ru-RU');
+
+/* ========== СНЕГОПАД НА CANVAS ========== */
+(function(){
+ const canvas=$('#snow'),ctx=canvas.getContext('2d');
+ let W,H,flakes=[],running=true,rafId=null;
+ const toggleBtn=$('#snowToggle');
+ function resize(){ W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight; }
+ function makeFlake(initial){
+  return {
+   x:Math.random()*W,
+   y:initial?Math.random()*H:-10,
+   r:Math.random()*2.5+0.8,
+   s:Math.random()*1.4+0.5,
+   drift:Math.random()*1.2-0.6,
+   alpha:Math.random()*0.55+0.35,
+   swing:Math.random()*Math.PI*2
+  };
+ }
+ function initFlakes(){
+  const count=Math.max(60,Math.floor((W*H)/16000));
+  flakes=Array.from({length:count},()=>makeFlake(true));
+ }
+ function draw(){
+  if(!running) return;
+  ctx.clearRect(0,0,W,H);
+  flakes.forEach(f=>{
+   f.swing+=0.01;
+   f.x+=f.drift+Math.sin(f.swing)*0.4;
+   f.y+=f.s;
+   if(f.y>H+5){ f.y=-10; f.x=Math.random()*W; }
+   if(f.x>W+5) f.x=-5;
+   if(f.x<-5) f.x=W+5;
+   ctx.beginPath();
+   ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
+   ctx.fillStyle='rgba(255,255,255,'+f.alpha+')';
+   ctx.fill();
+  });
+  rafId=requestAnimationFrame(draw);
+ }
+ function start(){ if(running) return; running=true; draw(); }
+ function stop(){ running=false; if(rafId) cancelAnimationFrame(rafId); ctx.clearRect(0,0,W,H); }
+ function setRunning(on){
+  if(on){ start(); toggleBtn.textContent='❄️ Снег: Вкл'; toggleBtn.classList.remove('off'); }
+  else{ stop(); toggleBtn.textContent='❄️ Снег: Выкл'; toggleBtn.classList.add('off'); }
+ }
+ toggleBtn.addEventListener('click',()=>setRunning(!running));
+ window.addEventListener('resize',()=>{ resize(); initFlakes(); });
+ resize(); initFlakes(); draw();
+ if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setRunning(false);
+ }
+})();
 
 /* ========== КОПИРОВАНИЕ НОМЕРА ДЛЯ MAX ========== */
 const PHONE_RAW='+79334402627';
@@ -429,8 +507,35 @@ $$('[data-copy-phone]').forEach(btn=>{
  btn.addEventListener('click',()=>copyPhone(btn));
 });
 
-/* ========== КАЛЬКУЛЯТОР ========== */
-const state={weight:'1.5',city:4000,kmRate:70,platform:'open',route:'city',km:80};
+/* ========== КАЛЬКУЛЯТОР СО СТРОГОЙ БЛОКИРОВКОЙ ПЛАТФОРМ ==========
+   Авто → только открытая платформа (закрытая disabled)
+   Груз → только закрытая платформа (открытая disabled)
+   ================================================================ */
+const state={type:'car',platform:'open',weight:'1.5',city:4000,kmRate:70,route:'city',km:80};
+const chipOpen=$('#chipOpen'),chipClosed=$('#chipClosed'),platformNote=$('#platformNote');
+
+function applyPlatformRules(){
+ if(state.type==='car'){
+  state.platform='open';
+  chipOpen.classList.add('active');
+  chipClosed.classList.remove('active');
+  chipOpen.disabled=false;
+  chipClosed.disabled=true;
+  chipClosed.innerHTML='Закрытая платформа <span class="lock">🔒</span>';
+  chipClosed.title='Недоступно для авто';
+  platformNote.innerHTML='Для автомобилей доступна <b>только открытая платформа</b>. Закрытая — только для грузов.';
+ }else{
+  state.platform='closed';
+  chipClosed.classList.add('active');
+  chipOpen.classList.remove('active');
+  chipClosed.disabled=false;
+  chipClosed.innerHTML='Закрытая платформа';
+  chipOpen.disabled=true;
+  chipOpen.innerHTML='Открытая платформа <span class="lock">🔒</span>';
+  chipOpen.title='Недоступно для грузов';
+  platformNote.innerHTML='Для грузов доступна <b>только закрытая платформа</b> — защита от снега, метели и грязи. Открытая — только для автомобилей.';
+ }
+}
 
 function calcPrice(){
  if(state.route==='city') return state.city;
@@ -440,8 +545,10 @@ function renderCalc(){
  const price=calcPrice();
  $('#calcSum').textContent=fmt(price);
  const platLabel=state.platform==='open'?'открытая':'закрытая';
+ const typeLabel=state.type==='car'?'Автомобиль':'Груз';
  const detail=[];
- detail.push('Вес: до '+state.weight.replace('.','.')+' т');
+ detail.push('Тип: '+typeLabel);
+ detail.push('Вес: до '+state.weight+' т');
  detail.push('Платформа: '+platLabel);
  if(state.route==='city'){
   detail.push('Маршрут: по Омску');
@@ -453,6 +560,23 @@ function renderCalc(){
  }
  $('#calcDetail').innerHTML=detail.map(t=>'<span>'+t+'</span>').join('');
 }
+
+$$('#typeChips .chip').forEach(c=>c.addEventListener('click',()=>{
+ $$('#typeChips .chip').forEach(x=>x.classList.remove('active'));
+ c.classList.add('active');
+ state.type=c.dataset.type;
+ applyPlatformRules();
+ renderCalc();
+}));
+
+$$('#platformChips .chip').forEach(c=>c.addEventListener('click',()=>{
+ if(c.disabled) return;
+ $$('#platformChips .chip').forEach(x=>x.classList.remove('active'));
+ c.classList.add('active');
+ state.platform=c.dataset.platform;
+ renderCalc();
+}));
+
 $$('#weightChips .chip').forEach(c=>c.addEventListener('click',()=>{
  $$('#weightChips .chip').forEach(x=>x.classList.remove('active'));
  c.classList.add('active');
@@ -461,12 +585,7 @@ $$('#weightChips .chip').forEach(c=>c.addEventListener('click',()=>{
  state.kmRate=Number(c.dataset.km);
  renderCalc();
 }));
-$$('#platformChips .chip').forEach(c=>c.addEventListener('click',()=>{
- $$('#platformChips .chip').forEach(x=>x.classList.remove('active'));
- c.classList.add('active');
- state.platform=c.dataset.platform;
- renderCalc();
-}));
+
 $$('#routeChips .chip').forEach(c=>c.addEventListener('click',()=>{
  $$('#routeChips .chip').forEach(x=>x.classList.remove('active'));
  c.classList.add('active');
@@ -474,18 +593,22 @@ $$('#routeChips .chip').forEach(c=>c.addEventListener('click',()=>{
  $('#rangeWrap').style.display=state.route==='highway'?'block':'none';
  renderCalc();
 }));
+
 const kmRange=$('#kmRange'),kmVal=$('#kmVal');
 kmRange.addEventListener('input',()=>{
  state.km=Number(kmRange.value);
  kmVal.textContent=state.km;
  renderCalc();
 });
+
+applyPlatformRules();
 renderCalc();
 
 $('#calcOrder').addEventListener('click',()=>{
  const sum=calcPrice();
  const platLabel=state.platform==='open'?'открытая':'закрытая';
- const msg='Здравствуйте! Хочу заказать перевозку. Вес: до '+state.weight+' т, платформа: '+platLabel+', маршрут: '+(state.route==='city'?'по Омску':'по трассе, '+state.km+' км')+'. Расчёт: от '+fmt(sum)+' ₽. ';
+ const typeLabel=state.type==='car'?'автомобиль':'груз';
+ const msg='Здравствуйте! Хочу заказать перевозку: '+typeLabel+', вес до '+state.weight+' т, платформа: '+platLabel+', маршрут: '+(state.route==='city'?'по Омску':'по трассе, '+state.km+' км')+'. Расчёт: от '+fmt(sum)+' ₽. ';
  copyPhone(null).then(()=>{
   showToast('Номер '+PHONE_PRETTY+' скопирован. Откройте MAX и напишите нам.');
  });
