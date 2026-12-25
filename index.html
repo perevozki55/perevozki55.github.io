@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Автоэвакуатор Омск — перевозка легковых авто до 1.5 т</title>
+<meta name="description" content="Бережная перевозка легковых авто в Омске и по трассе. До 1,5 тонн. Подача от 30 минут. +7 (933) 440-26-27">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F1115;--card:#181B21;--card2:#1F232B;--line:rgba(255,255,255,.08);--w:#fff;--muted:#8A93A3;--acc:#FFB800;--acc2:#FF9500;--fd:'Montserrat',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fd);font-size:16px;line-height:1.5;color:#fff;background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.no-scroll{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,6.5vw,4rem)}
+h2{font-size:clamp(1.6rem,4.4vw,2.6rem)}
+h3{font-size:clamp(1.05rem,2.4vw,1.4rem)}
+p{margin:0}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 16px}
+.section{padding:clamp(44px,7vw,88px) 0;position:relative}
+.acc{color:var(--acc)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--acc);margin-bottom:12px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--acc)}
+.head{margin-bottom:clamp(24px,4vw,44px)}
+.head p{color:var(--muted);margin-top:12px;max-width:640px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:10px;font-weight:800;font-size:.92rem;text-transform:uppercase;letter-spacing:.02em;transition:transform .2s,box-shadow .2s,background .2s,color .2s;min-height:52px;text-align:center;line-height:1.15}
+.btn-acc{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;box-shadow:0 10px 26px rgba(255,184,0,.35)}
+.btn-acc:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(255,184,0,.5)}
+.btn-out{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.28)}
+.btn-out:hover{border-color:var(--acc);color:var(--acc);transform:translateY(-2px)}
+.btn-sm{padding:10px 16px;font-size:.78rem;min-height:44px}
+.btn-block{width:100%}
+/* HEADER */
+.header{position:sticky;top:0;z-index:100;background:rgba(15,17,21,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header .container{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;display:grid;place-items:center;font-size:1.25rem;flex-shrink:0;font-weight:900}
+.logo-txt{font-weight:900;font-size:.86rem;letter-spacing:.02em;line-height:1.1;text-transform:uppercase}
+.logo-txt small{display:block;font-size:.56rem;letter-spacing:.16em;color:var(--acc);font-weight:700;margin-top:3px}
+.header-phone{display:flex;flex-direction:column;align-items:flex-end;text-align:right;line-height:1.1}
+.header-phone b{font-size:1.05rem;font-weight:900;color:#fff;letter-spacing:.01em}
+.header-phone small{font-size:.62rem;letter-spacing:.12em;color:var(--acc);font-weight:700;text-transform:uppercase;margin-top:3px}
+@media(max-width:640px){.header-phone b{font-size:.86rem}.logo-txt{font-size:.72rem}.logo-mark{width:34px;height:34px;font-size:1.05rem}}
+/* HERO */
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(40px,6vw,72px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-200px;right:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,184,0,.22),transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-220px;left:-140px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(255,149,0,.12),transparent 65%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:920px}
+.hero h1{margin-bottom:16px}
+.hero h1 span{color:var(--acc)}
+.hero-lead{font-size:clamp(.95rem,1.6vw,1.12rem);color:#C5CCD8;max-width:680px;margin-bottom:26px}
+.hero-lead b{color:#fff}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.hero-cta .btn{flex:1 1 260px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:100px;background:var(--card);border:1px solid var(--line);font-size:.78rem;font-weight:600;color:#D8DEE8}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+/* TARIFFS */
+.tariffs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.tariff{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 26px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.tariff:hover{transform:translateY(-6px);border-color:var(--acc)}
+.tariff::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at top right,rgba(255,184,0,.10),transparent 55%);pointer-events:none}
+.tariff .t-tag{display:inline-block;padding:5px 11px;border-radius:100px;background:rgba(255,184,0,.12);color:var(--acc);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.tariff h3{font-size:1.35rem;margin-bottom:14px;line-height:1.1}
+.tariff .t-price{font-size:clamp(2rem,5vw,2.8rem);font-weight:900;color:var(--acc);line-height:1;letter-spacing:-.02em;margin-bottom:6px}
+.tariff .t-price small{font-size:.82rem;color:var(--muted);font-weight:600;margin-left:6px;letter-spacing:.01em}
+.tariff ul{margin:14px 0 20px;display:flex;flex-direction:column;gap:7px}
+.tariff ul li{font-size:.88rem;color:#C5CCD8;display:flex;align-items:flex-start;gap:8px}
+.tariff ul li::before{content:"✓";color:var(--acc);font-weight:900;flex-shrink:0}
+.tariff .btn{width:100%}
+@media(max-width:760px){.tariffs{grid-template-columns:1fr}}
+/* CALC */
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:start}
+.calc-panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.calc-label{font-size:.7rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:10px;display:block}
+.calc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{flex:1 1 200px;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:transparent;color:#D8DEE8;font-weight:700;font-size:.86rem;transition:all .25s;min-height:52px;text-align:center;line-height:1.2}
+.chip:hover{border-color:var(--acc);color:#fff}
+.chip.active{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:var(--acc);color:#0F1115;box-shadow:0 8px 20px rgba(255,184,0,.3)}
+.calc-range{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--acc2),var(--acc));outline:none;margin:8px 0 6px}
+.calc-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--acc);cursor:pointer;box-shadow:0 4px 14px rgba(255,184,0,.55)}
+.calc-range::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--acc);cursor:pointer}
+.range-val{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.range-val b{font-size:1.9rem;font-weight:900;color:var(--acc);line-height:1}
+.range-val small{font-size:.78rem;color:var(--muted);font-weight:600}
+.calc-total{background:linear-gradient(135deg,#1a1d24 0%,#262a33 100%);border:1px solid var(--line);border-radius:18px;padding:26px 24px;position:sticky;top:92px}
+.calc-total .ct-eyebrow{font-size:.7rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:12px}
+.calc-total .ct-sum{font-size:clamp(2.2rem,5.5vw,3.2rem);font-weight:900;color:var(--acc);line-height:1;letter-spacing:-.02em;margin-bottom:6px}
+.calc-total .ct-sum small{font-size:.86rem;color:var(--muted);font-weight:600;margin-left:6px}
+.calc-total .ct-note{font-size:.82rem;color:var(--muted);margin-bottom:18px;line-height:1.5}
+.calc-total .ct-detail{font-size:.84rem;color:#D8DEE8;margin-bottom:18px;display:flex;flex-direction:column;gap:6px}
+.calc-total .ct-detail span::before{content:"— ";color:var(--acc)}
+.calc-total .btn{width:100%}
+@media(max-width:860px){.calc{grid-template-columns:1fr}.calc-total{position:static}}
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.why-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 22px;transition:transform .3s,border-color .3s}
+.why-card:hover{transform:translateY(-5px);border-color:var(--acc)}
+.why-card .w-ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;display:grid;place-items:center;font-size:1.5rem;font-weight:900;margin-bottom:16px}
+.why-card h3{font-size:1.05rem;margin-bottom:8px;line-height:1.25;min-height:2.5em}
+.why-card p{font-size:.86rem;color:var(--muted);line-height:1.55}
+@media(max-width:760px){.why{grid-template-columns:1fr}}
+/* CONTACTS */
+.contacts{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(26px,4vw,44px);position:relative;overflow:hidden}
+.contacts::before{content:"";position:absolute;top:-80px;right:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,184,0,.18),transparent 65%);pointer-events:none}
+.contacts-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.contacts h2{margin-bottom:14px}
+.contacts .c-phone{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:900;color:var(--acc);letter-spacing:-.01em;line-height:1;margin-bottom:8px;display:inline-block}
+.contacts .c-phone:hover{color:#fff}
+.contacts .c-note{font-size:.9rem;color:#C5CCD8;margin-bottom:18px;line-height:1.55}
+.contacts .c-note b{color:var(--acc)}
+.copy-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.copy-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:12px;background:rgba(255,184,0,.12);border:2px solid var(--acc);color:var(--acc);font-weight:800;font-size:.86rem;text-transform:uppercase;letter-spacing:.02em;transition:all .25s;min-height:52px}
+.copy-btn:hover{background:var(--acc);color:#0F1115;transform:translateY(-2px)}
+.copy-btn.copied{background:#2BB673;border-color:#2BB673;color:#fff}
+.copy-hint{margin-top:14px;padding:12px 16px;border-radius:10px;background:rgba(43,182,115,.12);border-left:3px solid #2BB673;color:#A6E5C0;font-size:.86rem;font-weight:600;opacity:0;transform:translateY(-6px);transition:opacity .3s,transform .3s;pointer-events:none}
+.copy-hint.show{opacity:1;transform:translateY(0)}
+/* FORM */
+.form-card{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:22px}
+.fg{margin-bottom:12px}
+.fg label{display:block;font-size:.68rem;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.fg label span{color:var(--acc)}
+.fc{width:100%;padding:13px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:#fff;font-family:inherit;font-size:.95rem;transition:border-color .25s}
+.fc:focus{outline:none;border-color:var(--acc)}
+textarea.fc{resize:vertical;min-height:64px}
+.form-success{display:none;text-align:center;padding:14px 0}
+.form-success.show{display:block;animation:pop .45s cubic-bezier(.22,.61,.36,1)}
+.form-success .fs-ic{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;font-size:1.8rem;font-weight:900}
+.form-success h3{font-size:1.25rem;margin-bottom:6px}
+.form-success p{font-size:.86rem;color:var(--muted)}
+@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+@media(max-width:760px){.contacts-inner{grid-template-columns:1fr;gap:22px}}
+/* FLOAT COPY */
+.float{position:fixed;bottom:18px;right:18px;z-index:150;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.float-btn{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0F1115;font-size:1.3rem;font-weight:900;display:grid;place-items:center;box-shadow:0 12px 30px rgba(255,184,0,.45);transition:transform .3s}
+.float-btn:hover{transform:scale(1.08)}
+.float-btn:active{transform:scale(.96)}
+/* FOOTER */
+.footer{background:#0A0C10;padding:36px 0 22px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;margin-bottom:24px}
+.footer h4{color:#fff;font-size:1rem;margin-bottom:10px;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+.footer a:hover{color:var(--acc)}
+.footer-bottom{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.76rem}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr}}
+/* TOAST */
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(120%);z-index:300;padding:14px 22px;border-radius:12px;background:#2BB673;color:#fff;font-weight:700;font-size:.9rem;box-shadow:0 16px 40px rgba(43,182,115,.5);transition:transform .4s cubic-bezier(.22,.61,.36,1);max-width:calc(100vw - 32px);text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<header class="header">
+ <div class="container">
+  <a href="#top" class="logo">
+   <span class="logo-mark">⛟</span>
+   <span class="logo-txt">Автоэвакуатор Омск<small>До 1.5 т · легковые</small></span>
+  </a>
+  <a class="header-phone" href="tel:+79334402627">
+   <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+   <b>+7 (933) 440-26-27</b>
+   <small>Запись в MAX</small>
+  </a>
+ </div>
+</header>
+
+<section class="hero" id="top">
+ <div class="container">
+  <div class="hero-inner">
+   <span class="eyebrow">Омск и трасса · 24/7</span>
+   <h1>Бережная перевозка <span>легковых авто</span> в Омске и по трассе</h1>
+   <p class="hero-lead">Только легковые авто <b>до 1,5 тонн</b> · Подача по городу <b>от 30 минут</b> · Без царапин и лишних переплат</p>
+   <div class="hero-cta">
+    <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+    <a class="btn btn-acc" href="tel:+79334402627">Позвонить +7 (933) 440-26-27</a>
+    <button class="btn btn-out" data-copy-phone>Писать в MAX (скопировать номер)</button>
+   </div>
+   <div class="badges">
+    <span class="badge"><i></i>Только легковые до 1,5 т</span>
+    <span class="badge"><i></i>Подача от 30 минут</span>
+    <span class="badge"><i></i>Работаем 24/7</span>
+    <span class="badge"><i></i>Цена заранее</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="tariffs">
+ <div class="container">
+  <div class="head">
+   <span class="eyebrow">Тарифы</span>
+   <h2>Два тарифа. <span class="acc">Без сюрпризов.</span></h2>
+   <p>Цена фиксируется до начала погрузки. Работаем с легковыми авто до 1,5 тонн.</p>
+  </div>
+  <div class="tariffs">
+   <div class="tariff">
+    <span class="t-tag">По городу</span>
+    <h3>Омск</h3>
+    <div class="t-price">от 4 000 ₽<small>по городу</small></div>
+    <ul>
+     <li>Подача от 30 минут в любой район</li>
+     <li>Аккуратная погрузка легкового авто до 1,5 т</li>
+     <li>Бережная фиксация без повреждения дисков и бампера</li>
+     <li>Оплата наличными или переводом</li>
+    </ul>
+    <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+    <a class="btn btn-acc" href="tel:+79334402627">Позвонить и заказать</a>
+   </div>
+   <div class="tariff">
+    <span class="t-tag">По трассе</span>
+    <h3>Межгород</h3>
+    <div class="t-price">от 70 ₽<small>/ км</small></div>
+    <ul>
+     <li>Перевозка в любой город по согласованию</li>
+     <li>Подача по согласованию времени</li>
+     <li>Работаем 24/7, включая выходные</li>
+     <li>Честная цена, озвученная заранее</li>
+    </ul>
+    <a class="btn btn-acc" href="tel:+79334402627">Позвонить и заказать</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="calc">
+ <div class="container">
+  <div class="head">
+   <span class="eyebrow">Калькулятор</span>
+   <h2>Рассчитай <span class="acc">стоимость</span> за 10 секунд</h2>
+   <p>Выбери маршрут — увидишь примерную цену сразу. Точная сумма подтверждается по телефону.</p>
+  </div>
+  <div class="calc">
+   <div class="calc-panel">
+    <span class="calc-label">Маршрут</span>
+    <div class="calc-chips" id="routeChips">
+     <button class="chip active" data-route="city" data-base="4000">По Омску (от 4 000 ₽)</button>
+     <button class="chip" data-route="highway" data-base="4000">По трассе (от 70 ₽/км)</button>
+    </div>
+    <div id="rangeWrap" style="display:none">
+     <span class="calc-label">Расстояние</span>
+     <input class="calc-range" type="range" id="kmRange" min="20" max="600" value="80" step="10">
+     <div class="range-val"><b id="kmVal">80</b><small>км</small></div>
+    </div>
+   </div>
+   <aside class="calc-total">
+    <div class="ct-eyebrow">Примерная стоимость</div>
+    <div class="ct-sum"><span id="calcSum">4 000</span><small>₽</small></div>
+    <div class="ct-note">Итоговая цена может меняться в зависимости от сложности погрузки и точного адреса</div>
+    <div class="ct-detail" id="calcDetail"></div>
+    <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+    <button class="btn btn-acc" id="calcOrder">Заказать (написать в MAX)</button>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="why">
+ <div class="container">
+  <div class="head">
+   <span class="eyebrow">Почему мы</span>
+   <h2>Три причины <span class="acc">доверить нам авто</span></h2>
+  </div>
+  <div class="why">
+   <div class="why-card">
+    <div class="w-ic">🚗</div>
+    <h3>Специализация только на легковых</h3>
+    <p>Мы не «универсалы» — работаем только с легковыми авто до 1,5 тонн. Знаем нюансы каждой модели.</p>
+   </div>
+   <div class="why-card">
+    <div class="w-ic">🛡</div>
+    <h3>Бережная фиксация</h3>
+    <p>Специальные ремни и мягкие подкладки. Без повреждения дисков, бампера и порогов.</p>
+   </div>
+   <div class="why-card">
+    <div class="w-ic">⏱</div>
+    <h3>Работаем 24/7</h3>
+    <p>Честная цена, озвученная заранее. Звоните в любое время — ответим и выедем.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="contacts">
+ <div class="container">
+  <div class="contacts">
+   <div class="contacts-inner">
+    <div>
+     <span class="eyebrow">Контакты</span>
+     <h2>Звоните или пишите <span class="acc">в MAX</span></h2>
+     <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+     <a class="c-phone" href="tel:+79334402627">+7 (933) 440-26-27</a>
+     <p class="c-note">Для быстрого заказа <b>пишите в мессенджер MAX по номеру +7 (933) 440-26-27</b> или звоните — ответим сразу и назовём точную цену.</p>
+     <div class="copy-row">
+      <button class="copy-btn" data-copy-phone>📋 Скопировать номер для MAX</button>
+     </div>
+     <div class="copy-hint" id="copyHint">Номер скопирован! Откройте MAX и напишите нам.</div>
+    </div>
+    <div class="form-card">
+     <div id="formWrap">
+      <form id="contactForm">
+       <div class="fg"><label>Имя <span>*</span></label><input class="fc" type="text" name="name" required placeholder="Как к вам обращаться"></div>
+       <div class="fg"><label>Телефон <span>*</span></label><input class="fc" type="tel" name="phone" id="phone" required placeholder="+7 (___) ___-__-__"></div>
+       <div class="fg"><label>Что перевезти</label><textarea class="fc" name="comment" placeholder="Марка авто, откуда и куда"></textarea></div>
+       <button class="btn btn-acc btn-block" type="submit">Отправить заявку</button>
+      </form>
+     </div>
+     <div class="form-success" id="formSuccess">
+      <div class="fs-ic">✓</div>
+      <h3>Заявка отправлена!</h3>
+      <p>Мы свяжемся с вами в ближайшее время. Для ускорения — напишите в MAX на +7 (933) 440-26-27.</p>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<button class="float-btn" data-copy-phone aria-label="Скопировать номер для MAX" title="Скопировать номер для MAX">📋</button>
+<div class="toast" id="toast">Номер скопирован! Откройте MAX и напишите нам.</div>
+
+<footer class="footer">
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h4>Автоэвакуатор Омск</h4>
+    <p>Бережная перевозка легковых авто до 1,5 тонн в Омске и по трассе. Работаем 24/7. Честные цены.</p>
+   </div>
+   <div>
+    <h4>Контакты</h4>
+    <ul style="display:flex;flex-direction:column;gap:6px">
+     <!-- ⚠ ТЕЛЕФОН: +7 (933) 440-26-27 -->
+     <li><a href="tel:+79334402627">+7 (933) 440-26-27</a></li>
+     <li>Писать в MAX: +7 (933) 440-26-27</li>
+     <li>Круглосуточно, 7 дней в неделю</li>
+    </ul>
+   </div>
+   <div>
+    <h4>Разделы</h4>
+    <ul style="display:flex;flex-direction:column;gap:6px">
+     <li><a href="#tariffs">Тарифы</a></li>
+     <li><a href="#calc">Калькулятор</a></li>
+     <li><a href="#why">Почему мы</a></li>
+     <li><a href="#contacts">Контакты</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <span>© 2025 Автоэвакуатор Омск · до 1.5 т.</span>
+   <span>Омск · трасса · 24/7</span>
+  </div>
+ </div>
+</footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const fmt=n=>n.toLocaleString('ru-RU');
+
+/* ========== КОПИРОВАНИЕ НОМЕРА ДЛЯ MAX ========== */
+const PHONE_RAW='+79334402627';
+const PHONE_PRETTY='+7 (933) 440-26-27';
+const toast=$('#toast'),copyHint=$('#copyHint');
+let toastTimer=null;
+
+function showToast(msg){
+ toast.textContent=msg;
+ toast.classList.add('show');
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>toast.classList.remove('show'),3200);
+}
+function showHint(){
+ copyHint.classList.add('show');
+ setTimeout(()=>copyHint.classList.remove('show'),4000);
+}
+async function copyPhone(btn){
+ let ok=false;
+ try{
+  if(navigator.clipboard&&window.isSecureContext){
+   await navigator.clipboard.writeText(PHONE_RAW);
+   ok=true;
+  }else{
+   const ta=document.createElement('textarea');
+   ta.value=PHONE_RAW;
+   ta.style.cssText='position:fixed;top:-9999px;opacity:0';
+   document.body.appendChild(ta);
+   ta.select();
+   ok=document.execCommand('copy');
+   document.body.removeChild(ta);
+  }
+ }catch(e){ ok=false; }
+
+ if(ok){
+  showToast('Номер скопирован! Откройте MAX и напишите нам.');
+  showHint();
+  if(btn){
+   const old=btn.textContent;
+   btn.classList.add('copied');
+   btn.textContent='✓ Номер скопирован';
+   setTimeout(()=>{btn.classList.remove('copied');btn.textContent=old;},2400);
+  }
+ }else{
+  showToast('Не удалось скопировать. Номер: '+PHONE_PRETTY);
+ }
+}
+$$('[data-copy-phone]').forEach(btn=>{
+ btn.addEventListener('click',()=>copyPhone(btn));
+});
+
+/* ========== КАЛЬКУЛЯТОР ========== */
+const state={route:'city',km:80};
+const RATE_KM=70;
+const CITY_BASE=4000;
+
+function calcPrice(){
+ if(state.route==='city') return CITY_BASE;
+ return state.km*RATE_KM;
+}
+function renderCalc(){
+ const price=calcPrice();
+ $('#calcSum').textContent=fmt(price);
+ const detail=[];
+ if(state.route==='city'){
+  detail.push('Маршрут: по Омску');
+  detail.push('Подача: от 30 минут');
+  detail.push('Только легковые авто до 1,5 т');
+ }else{
+  detail.push('Маршрут: по трассе / межгород');
+  detail.push('Расстояние: '+state.km+' км');
+  detail.push('Ставка: '+RATE_KM+' ₽/км');
+ }
+ $('#calcDetail').innerHTML=detail.map(t=>'<span>'+t+'</span>').join('');
+}
+$$('#routeChips .chip').forEach(c=>c.addEventListener('click',()=>{
+ $$('#routeChips .chip').forEach(x=>x.classList.remove('active'));
+ c.classList.add('active');
+ state.route=c.dataset.route;
+ $('#rangeWrap').style.display=state.route==='highway'?'block':'none';
+ renderCalc();
+}));
+const kmRange=$('#kmRange'),kmVal=$('#kmVal');
+kmRange.addEventListener('input',()=>{
+ state.km=Number(kmRange.value);
+ kmVal.textContent=state.km;
+ renderCalc();
+});
+renderCalc();
+
+$('#calcOrder').addEventListener('click',()=>{
+ const sum=calcPrice();
+ const msg=state.route==='city'
+  ?'Здравствуйте! Хочу заказать эвакуатор по Омску. Расчёт: от '+fmt(sum)+' ₽. '
+  :'Здравствуйте! Хочу заказать эвакуатор по трассе. Расстояние: '+state.km+' км, расчёт: от '+fmt(sum)+' ₽. ';
+ copyPhone(null).then(()=>{
+  showToast('Номер '+PHONE_PRETTY+' скопирован. Откройте MAX и напишите нам.');
+ });
+});
+
+/* ========== ФОРМА ========== */
+const contactForm=$('#contactForm'),formWrap=$('#formWrap'),formSuccess=$('#formSuccess'),phone=$('#phone');
+phone.addEventListener('input',()=>{
+ let d=phone.value.replace(/\D/g,'');
+ if(d.startsWith('8'))d='7'+d.slice(1);
+ if(!d.startsWith('7'))d='7'+d;
+ d=d.slice(0,11);
+ const p=['+7'];
+ if(d.length>1)p.push(' ('+d.slice(1,4));
+ if(d.length>=4)p.push(') '+d.slice(4,7));
+ if(d.length>=7)p.push('-'+d.slice(7,9));
+ if(d.length>=9)p.push('-'+d.slice(9,11));
+ phone.value=p.join('');
+});
+phone.addEventListener('focus',()=>{if(!phone.value)phone.value='+7 (';});
+
+contactForm.addEventListener('submit',e=>{
+ e.preventDefault();
+ const data=Object.fromEntries(new FormData(contactForm).entries());
+ if(!data.name||!data.phone){
+  alert('Заполните имя и телефон.');
+  return;
+ }
+ formWrap.style.display='none';
+ formSuccess.classList.add('show');
+ setTimeout(()=>{
+  formSuccess.classList.remove('show');
+  formWrap.style.display='';
+  contactForm.reset();
+ },5000);
+});
+</script>
+</body>
+</html>
